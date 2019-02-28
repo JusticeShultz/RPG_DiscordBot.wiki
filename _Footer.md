@@ -1,0 +1,1 @@
+[Click me](https://justiceshultz.github.io/pages/DiscordBotDocs.html)
