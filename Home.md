@@ -1,1 +1,1 @@
-You can find documentation and links for the bot [here](https://justiceshultz.github.io/pages/DiscordBotDocs.html)
+You can find documentation and links for the bot [here.](https://justiceshultz.github.io/pages/DiscordBotDocs.html)
