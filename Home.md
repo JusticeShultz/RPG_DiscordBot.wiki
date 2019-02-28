@@ -1,1 +1,1 @@
-Welcome to the RPG Discord Bot wiki!
+You can find documentation and links for the bot [here](https://justiceshultz.github.io/pages/DiscordBotDocs.html)
